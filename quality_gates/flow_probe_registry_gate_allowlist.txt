@@ -1,0 +1,7 @@
+# Exact, source-absent registry keys and dedicated-handler declaration drift.
+# Remove one entry when its source declaration is repaired; wildcards are forbidden.
+plugin::macos_vault_plugin::check_keychain
+plugin::macos_vault_plugin::qualify
+plugin::codex_filesystem_session_source_plugin::qualify
+plugin::claude_code_filesystem_session_source_plugin::qualify
+plugin::schwab_market_data_plugin::test_connection

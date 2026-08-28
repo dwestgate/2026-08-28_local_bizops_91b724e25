@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "profile_version": "context-action-costs-v1",
+  "effective_at": "2026-08-22T00:00:00+00:00",
+  "provenance": {
+    "source_ref": "Codex transcript session 01a02aa1-8dc2-7503-bf45-79a415d73b6c, token_count rows at 2026-08-22T19:02:11.930Z and 2026-08-22T19:03:11.489Z",
+    "refresh_status": "current"
+  },
+  "profiles": [
+    {
+      "provider": "openai",
+      "runtime": "codex",
+      "model": "gpt-5.6-sol",
+      "effort": "xhigh",
+      "action": "compact",
+      "boot_prefix": {"estimate_tokens": null, "estimator": "unavailable", "sample_count": 0, "uncertainty": "not isolated", "measurement_population": []},
+      "rehydration_prefix": {"estimate_tokens": null, "estimator": "unavailable", "sample_count": 0, "uncertainty": "not isolated", "measurement_population": []},
+      "action_prefix": {"estimate_tokens": 25844, "estimator": "single observed first-positive post-compact reading", "sample_count": 1, "uncertainty": "one historical specimen; action-produced cost not isolated", "measurement_population": ["session 01a02aa1-8dc2-7503-bf45-79a415d73b6c: automatic compaction 219971 -> 25844 model-visible input tokens"]},
+      "measured_at": "2026-08-22T19:03:11.489+00:00",
+      "applicability_limits": "post-action prefix only; compact action cost is not measured and needs coordinator-owned disposable-session proof",
+      "cache_read_multiplier": 0.1,
+      "cache_write_multiplier": 1.25,
+      "priced": false
+    },
+    {
+      "provider": "openai",
+      "runtime": "codex",
+      "model": "gpt-5.6-sol",
+      "effort": "xhigh",
+      "action": "clear",
+      "boot_prefix": {"estimate_tokens": null, "estimator": "unavailable", "sample_count": 0, "uncertainty": "not measured", "measurement_population": []},
+      "rehydration_prefix": {"estimate_tokens": null, "estimator": "unavailable", "sample_count": 0, "uncertainty": "not measured", "measurement_population": []},
+      "action_prefix": {"estimate_tokens": null, "estimator": "unavailable", "sample_count": 0, "uncertainty": "not measured", "measurement_population": []},
+      "measured_at": "2026-08-22T19:30:00+00:00",
+      "applicability_limits": "requires coordinator-owned disposable clear sessions; no live session may be destroyed for this calibration",
+      "cache_read_multiplier": 0.1,
+      "cache_write_multiplier": 1.25,
+      "priced": false
+    },
+    {
+      "provider": "anthropic",
+      "runtime": "claude_code",
+      "model": "claude-fable-5",
+      "effort": "high",
+      "action": "clear",
+      "boot_prefix": {"estimate_tokens": 43474, "estimator": "measured median", "sample_count": 1, "uncertainty": "fleet calibration retained from current policy", "measurement_population": ["claude-fable-5 seat boot prefix"]},
+      "rehydration_prefix": {"estimate_tokens": 38415, "estimator": "measured median", "sample_count": 1, "uncertainty": "fleet calibration retained from current policy", "measurement_population": ["claude-fable-5 seat rehydration prefix"]},
+      "action_prefix": {"estimate_tokens": 81889, "estimator": "sum of boot and rehydration estimates", "sample_count": 1, "uncertainty": "representative Fable seat profile", "measurement_population": ["claude-fable-5 representative clear"]},
+      "measured_at": "2026-08-07T00:00:00+00:00",
+      "applicability_limits": "preserves current Claude Fable high-effort clear behavior only",
+      "cache_read_multiplier": 0.1,
+      "cache_write_multiplier": 2.0,
+      "priced": true
+    }
+  ]
+}

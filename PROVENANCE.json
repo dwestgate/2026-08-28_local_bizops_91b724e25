@@ -1,0 +1,72 @@
+{
+  "ancestry": [],
+  "bundle": {
+    "name": "macos-bizops",
+    "platform": "local"
+  },
+  "lineage": [
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "502c30a0-63da-548f-bf59-8856c667a71c",
+      "source_commit": "3933884f2ea843250116a7c8dc847449f512c0db",
+      "source_date": "2026-08-24T18:43:53-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "cefbba90-1fbf-55a4-9983-18547e30a12e",
+      "source_commit": "984abdf9bb4981c9ec548884db8f8bca08574eb4",
+      "source_date": "2026-08-24T20:40:45-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "24906382-9f11-5a18-88ef-2a017c828a42",
+      "source_commit": "7489996e24a774e476bdf1947a855d011c9564fb",
+      "source_date": "2026-08-24T21:47:05-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "24da8eaa-0a34-5380-8672-a8525e98b9c1",
+      "source_commit": "d0005eac980d8834f7da09af5134ce10eb35a0ee",
+      "source_date": "2026-08-25T00:42:27-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "fce92796-105e-5ce7-85eb-2ba61492d30e",
+      "source_commit": "bddc78076ebb80c5d4e646ce8bb28c54c9b8dd39",
+      "source_date": "2026-08-25T02:29:53-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "f337c21d-cfbc-5ba0-bf11-800c616a3605",
+      "source_commit": "19a0afdd9f4664623865119394cba955c203819e",
+      "source_date": "2026-08-25T06:25:00-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "740d49d2-492e-5798-b5d3-94f17db96e9f",
+      "source_commit": "30d7db2003ad0a52ebd857330c951b4cda352f7c",
+      "source_date": "2026-08-26T08:24:18-07:00"
+    },
+    {
+      "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+      "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+      "seed_id": "45cbfe4e-7758-5e3b-9254-a7247bffe034",
+      "source_commit": "5f36cb4ff4266d4d502f379a9f49cc6d4335ec1e",
+      "source_date": "2026-08-26T13:41:25-07:00"
+    }
+  ],
+  "manifest_sha256": "3df64ffcf5a8a978ebe3892f9fbef5f57e5f107c9eedb4221073cf50d258790a",
+  "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+  "schema_version": 1,
+  "seed_id": "1462d2f7-99bb-51fb-83de-e1c97c87f6de",
+  "signature": null,
+  "source_commit": "91b724e25d04eea25f1eec04e3a348f4329011b2",
+  "source_date": "2026-08-28T00:42:58-07:00"
+}

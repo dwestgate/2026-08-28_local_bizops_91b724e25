@@ -1,0 +1,14 @@
+# {{SOLET_NAME}}.zsh — per-solet shell environment, sourced by ~/.zshrc.
+# Lives in the deployment directory so improvements arrive via `git pull`, never another
+# ~/.zshrc replacement.
+#
+# Commands this puts on PATH:
+#   claude-{{SOLET_NAME}} [label] [model] [effort]
+#       start a properly-named Claude Code session connected to {{SOLET_NAME}}
+#   codex-{{SOLET_NAME}} [role] [codex arguments ...]
+#       start stock Codex with the no-MCP watcher and durable inbox identity armed
+#   launch-{{SOLET_NAME}}
+#       run {{SOLET_NAME}} in the foreground (debugging; launchd is the
+#       normal run mode — see the hydration runbook before using this)
+
+export PATH="{{CLONE_DIR}}/client/bin:$HOME/.local/bin:$PATH"
